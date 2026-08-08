@@ -1,0 +1,1 @@
+.venv/ __pycache__/ *.pyc data/phone_resale_data.csv model/model.pkl model/model_comparison.csv
